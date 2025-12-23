@@ -4,12 +4,11 @@
   "version": "${version}",
 
   "name": "OwLeafUtilsCommon",
-  "description": "",
-  "authors": [],
+  "description": "By s1rWolf",
+  "authors": ["s1r_WolfYT"],
   "contact": {},
 
   "license": "All-Rights-Reserved",
-  "icon": "assets/owleafutils/icon.png",
 
   "entrypoints": {
     "main": [

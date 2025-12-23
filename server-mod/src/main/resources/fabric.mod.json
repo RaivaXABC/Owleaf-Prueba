@@ -3,11 +3,10 @@
   "id": "owleafutils-server",
   "version": "${version}",
   "name": "server-mod",
-  "description": "",
-  "authors": [],
+  "description": "By s1rWolf",
+  "authors": ["s1r_WolfYT"],
   "contact": {},
   "license": "All-Rights-Reserved",
-  "icon": "assets/owleafutils-server/icon.png",
   "environment": "server",
   "entrypoints": {
     "server": [
