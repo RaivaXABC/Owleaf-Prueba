@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="Gradle: remapped.net.fabricmc.fabric-api:fabric-data-attachment-api-v1-652de5e3:1.4.5+6116a37819" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="remapped.net.fabricmc.fabric-api" artifactId="fabric-data-attachment-api-v1-652de5e3" version="1.4.5+6116a37819" baseVersion="1.4.5+6116a37819" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/server-mod/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-data-attachment-api-v1-652de5e3/1.4.5+6116a37819/fabric-data-attachment-api-v1-652de5e3-1.4.5+6116a37819.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

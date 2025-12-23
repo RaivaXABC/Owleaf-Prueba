@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/common-mod.iml" filepath="$PROJECT_DIR$/.idea/modules/common-mod.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/common-mod.main.iml" filepath="$PROJECT_DIR$/.idea/modules/common-mod.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/common-mod.test.iml" filepath="$PROJECT_DIR$/.idea/modules/common-mod.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/server-mod.iml" filepath="$PROJECT_DIR$/.idea/modules/server-mod.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/server-mod.main.iml" filepath="$PROJECT_DIR$/.idea/modules/server-mod.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/server-mod.test.iml" filepath="$PROJECT_DIR$/.idea/modules/server-mod.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/wolf.inf.owleafutils.common-mod.main.iml" filepath="$PROJECT_DIR$/.idea/modules/wolf.inf.owleafutils.common-mod.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/wolf.inf.owleafutils.common-mod.test.iml" filepath="$PROJECT_DIR$/.idea/modules/wolf.inf.owleafutils.common-mod.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/wolf.inf.owleafutils.server-mod.main.iml" filepath="$PROJECT_DIR$/.idea/modules/wolf.inf.owleafutils.server-mod.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/wolf.inf.owleafutils.server-mod.test.iml" filepath="$PROJECT_DIR$/.idea/modules/wolf.inf.owleafutils.server-mod.test.iml" />
+    </modules>
+  </component>
+</project>

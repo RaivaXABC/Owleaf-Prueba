@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="Gradle: net.minecraft:minecraft-merged-48f5f74c97:1.21.1-net.fabricmc.yarn.1_21_1.1.21.1+build.3-v2" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="net.minecraft" artifactId="minecraft-merged-48f5f74c97" version="1.21.1-net.fabricmc.yarn.1_21_1.1.21.1+build.3-v2" baseVersion="1.21.1-net.fabricmc.yarn.1_21_1.1.21.1+build.3-v2" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/server-mod/.gradle/loom-cache/minecraftMaven/net/minecraft/minecraft-merged-48f5f74c97/1.21.1-net.fabricmc.yarn.1_21_1.1.21.1+build.3-v2/minecraft-merged-48f5f74c97-1.21.1-net.fabricmc.yarn.1_21_1.1.21.1+build.3-v2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

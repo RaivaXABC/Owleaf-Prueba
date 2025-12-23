@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "owleafutils-server",
+  "version": "1.0-SNAPSHOT",
+  "name": "server-mod",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/owleafutils-server/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "server": [
+      "wolf.inf.owleafutils.server.OwleafUtilsServer"
+    ]
+  },
+
+  "mixins": [
+    "owleafutils-server.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=0.18.3",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "owleafutils-common": "*"
+  }
+}

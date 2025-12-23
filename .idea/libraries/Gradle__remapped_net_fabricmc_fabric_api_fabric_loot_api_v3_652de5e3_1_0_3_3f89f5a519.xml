@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="Gradle: remapped.net.fabricmc.fabric-api:fabric-loot-api-v3-652de5e3:1.0.3+3f89f5a519" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="remapped.net.fabricmc.fabric-api" artifactId="fabric-loot-api-v3-652de5e3" version="1.0.3+3f89f5a519" baseVersion="1.0.3+3f89f5a519" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/server-mod/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-loot-api-v3-652de5e3/1.0.3+3f89f5a519/fabric-loot-api-v3-652de5e3-1.0.3+3f89f5a519.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "owleafutils-common",
+  "version": "1.0-SNAPSHOT",
+
+  "name": "OwLeafUtilsCommon",
+  "description": "",
+  "authors": [],
+  "contact": {},
+
+  "license": "All-Rights-Reserved",
+  "icon": "assets/owleafutils/icon.png",
+
+  "entrypoints": {
+    "main": [
+      "wolf.inf.owleafutils.OwleafUtilsCommon"
+    ],
+    "client": [
+      "wolf.inf.owleafutils.client.OwleafUtilsClient"
+    ]
+  },
+
+  "mixins": [
+  ],
+
+  "depends": {
+    "fabricloader": ">=0.18.3",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

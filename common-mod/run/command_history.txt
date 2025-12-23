@@ -1,0 +1,14 @@
+/summon owleafutils:leaf_grabber
+/effect give Player423 minecraft:regeneration 1 255
+/time set night
+/summon minecraft:zombie
+/effect give @e[type=owleafutils:leaf_grabber]
+/effect give @e[type=owleafutils:leaf_grabber] minecraft:glowing infinite 1
+/locate biome minecraft:dark_forest
+/tp @s 393 81 -146
+/effect give @e[type=owleafutils:leaf_grabber] minecraft:glowing infinite 1
+/summon owleafutils:leaf_grabber
+/locate biome minecraft:desert
+/tp @s 2827 62 2353
+/time set night
+/effect give @e[type=owleafutils:leaf_grabber] minecraft:glowing infinite

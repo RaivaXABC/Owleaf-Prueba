@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="Gradle: remapped.net.fabricmc.fabric-api:fabric-transfer-api-v1-652de5e3:5.4.3+c24bd99419" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="remapped.net.fabricmc.fabric-api" artifactId="fabric-transfer-api-v1-652de5e3" version="5.4.3+c24bd99419" baseVersion="5.4.3+c24bd99419" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/server-mod/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-transfer-api-v1-652de5e3/5.4.3+c24bd99419/fabric-transfer-api-v1-652de5e3-5.4.3+c24bd99419.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel target="1.6">
+      <module name="common-mod" target="21" />
+      <module name="owleafcommon" target="21" />
+      <module name="server-mod" target="21" />
+      <module name="wolf.inf.common-mod.main" target="21" />
+      <module name="wolf.inf.common-mod.test" target="21" />
+      <module name="wolf.inf.owleafutils.common-mod.main" target="21" />
+      <module name="wolf.inf.owleafutils.common-mod.test" target="21" />
+      <module name="wolf.inf.owleafutils.server-mod.main" target="21" />
+      <module name="wolf.inf.owleafutils.server-mod.test" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

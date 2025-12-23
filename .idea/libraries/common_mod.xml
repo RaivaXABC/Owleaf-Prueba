@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="common-mod">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/common-mod" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="file://$PROJECT_DIR$/common-mod/src/main/java" />
+    </SOURCES>
+  </library>
+</component>
